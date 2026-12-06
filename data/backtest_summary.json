@@ -1,50 +1,50 @@
 {
   "total_signals": 1779,
-  "total_completed_signals": 1041,
-  "total_pending_signals": 738,
-  "avg_1d_return": 0.0049,
-  "avg_3d_return": 0.0172,
-  "avg_7d_return": 0.0188,
+  "total_completed_signals": 1089,
+  "total_pending_signals": 690,
+  "avg_1d_return": 0.0061,
+  "avg_3d_return": 0.0174,
+  "avg_7d_return": 0.0209,
   "avg_30d_return": 0.0413,
-  "win_rate_1d": 0.5533,
-  "win_rate_7d": 0.5869,
+  "win_rate_1d": 0.5638,
+  "win_rate_7d": 0.5941,
   "win_rate_30d": 0.5992,
-  "avg_spy_relative_7d": -0.0034,
+  "avg_spy_relative_7d": -0.0014,
   "performance_by_recommendation_type": {
     "High-upside catalyst trade": {
-      "count": 96,
-      "avg_return": -0.0247,
-      "win_rate": 0.4792
+      "count": 101,
+      "avg_return": -0.0218,
+      "win_rate": 0.495
     },
     "Analyst upside watch": {
-      "count": 63,
-      "avg_return": 0.0333,
-      "win_rate": 0.619
+      "count": 65,
+      "avg_return": 0.0322,
+      "win_rate": 0.6154
     },
     "Strong retail acceleration": {
-      "count": 49,
-      "avg_return": 0.016,
-      "win_rate": 0.551
+      "count": 52,
+      "avg_return": 0.0128,
+      "win_rate": 0.5385
     },
     "Institutional-style accumulation": {
-      "count": 597,
-      "avg_return": 0.0262,
-      "win_rate": 0.603
+      "count": 624,
+      "avg_return": 0.0294,
+      "win_rate": 0.6122
     },
     "Volatile momentum setup": {
-      "count": 8,
-      "avg_return": -0.0892,
-      "win_rate": 0.25
+      "count": 9,
+      "avg_return": -0.0697,
+      "win_rate": 0.3333
     },
     "Aggressive growth watch": {
-      "count": 82,
-      "avg_return": 0.0265,
-      "win_rate": 0.622
+      "count": 87,
+      "avg_return": 0.0297,
+      "win_rate": 0.6437
     },
     "Watchlist": {
-      "count": 135,
-      "avg_return": 0.0157,
-      "win_rate": 0.5926
+      "count": 140,
+      "avg_return": 0.0148,
+      "win_rate": 0.5857
     },
     "Panic selloff": {
       "count": 8,
@@ -59,14 +59,14 @@
   },
   "performance_by_confidence_label": {
     "HIGH": {
-      "count": 152,
-      "avg_return": 0.0214,
-      "win_rate": 0.6053
+      "count": 154,
+      "avg_return": 0.0217,
+      "win_rate": 0.6039
     },
     "MEDIUM": {
-      "count": 881,
-      "avg_return": 0.0184,
-      "win_rate": 0.5834
+      "count": 927,
+      "avg_return": 0.0208,
+      "win_rate": 0.5922
     },
     "LOW": {
       "count": 8,
@@ -76,9 +76,9 @@
   },
   "performance_by_sector_group": {
     "unknown": {
-      "count": 841,
-      "avg_return": 0.0133,
-      "win_rate": 0.56
+      "count": 885,
+      "avg_return": 0.0161,
+      "win_rate": 0.5695
     },
     "Space / aerospace": {
       "count": 18,
@@ -86,14 +86,14 @@
       "win_rate": 0.4444
     },
     "Semiconductors": {
-      "count": 67,
-      "avg_return": 0.0204,
-      "win_rate": 0.5522
+      "count": 69,
+      "avg_return": 0.0225,
+      "win_rate": 0.5652
     },
     "AI / software": {
-      "count": 74,
-      "avg_return": 0.0911,
-      "win_rate": 0.9054
+      "count": 76,
+      "avg_return": 0.0878,
+      "win_rate": 0.8947
     },
     "EV / clean energy": {
       "count": 16,
@@ -118,41 +118,41 @@
   },
   "performance_by_under_15_flag": {
     "unknown": {
-      "count": 856,
-      "avg_return": 0.0252,
-      "win_rate": 0.6086
+      "count": 898,
+      "avg_return": 0.0264,
+      "win_rate": 0.6136
     },
     "True": {
-      "count": 185,
-      "avg_return": -0.0109,
-      "win_rate": 0.4865
+      "count": 191,
+      "avg_return": -0.005,
+      "win_rate": 0.5026
     }
   },
   "performance_by_alert_type": {
     "Attention acceleration above 3x": {
-      "count": 144,
-      "avg_return": 0.024,
-      "win_rate": 0.5903
+      "count": 147,
+      "avg_return": 0.0234,
+      "win_rate": 0.585
     },
     "Analyst upside above 20%": {
-      "count": 93,
-      "avg_return": 0.0613,
-      "win_rate": 0.7204
+      "count": 96,
+      "avg_return": 0.062,
+      "win_rate": 0.7292
     },
     "Bullish consensus strengthening": {
-      "count": 59,
-      "avg_return": 0.0409,
-      "win_rate": 0.6102
+      "count": 62,
+      "avg_return": 0.0341,
+      "win_rate": 0.5968
     },
     "New strong catalyst signal": {
-      "count": 183,
-      "avg_return": 0.0268,
-      "win_rate": 0.612
+      "count": 190,
+      "avg_return": 0.0292,
+      "win_rate": 0.6105
     },
     "Market confirmation improving": {
-      "count": 57,
-      "avg_return": -0.0158,
-      "win_rate": 0.5263
+      "count": 65,
+      "avg_return": -0.0111,
+      "win_rate": 0.5538
     }
   },
   "message": null
