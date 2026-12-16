@@ -25098,7 +25098,7 @@
     "return_1d": 0.0,
     "return_3d": 0.0,
     "return_7d": -0.0041,
-    "return_30d": 0.0,
+    "return_30d": -0.0,
     "spy_relative_1d": 0.0154,
     "spy_relative_3d": -0.0083,
     "spy_relative_7d": -0.0415,
