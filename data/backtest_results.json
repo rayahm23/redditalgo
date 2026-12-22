@@ -2751,11 +2751,11 @@
     "pending": false,
     "pending_reason": null,
     "error": null,
-    "return_1d": 0.0014,
+    "return_1d": 0.0013,
     "return_3d": -0.0037,
     "return_7d": -0.0621,
     "return_30d": 0.0358,
-    "spy_relative_1d": 0.0016,
+    "spy_relative_1d": 0.0015,
     "spy_relative_3d": -0.0115,
     "spy_relative_7d": -0.0708,
     "spy_relative_30d": 0.0317,
@@ -29308,19 +29308,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0008,
-    "return_3d": -0.0149,
-    "return_7d": -0.0192,
-    "return_30d": null,
-    "spy_relative_1d": -0.015,
-    "spy_relative_3d": -0.0454,
-    "spy_relative_7d": -0.0507,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0276,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29352,19 +29342,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0535,
-    "return_3d": 0.0889,
-    "return_7d": 0.1848,
-    "return_30d": null,
-    "spy_relative_1d": 0.0393,
-    "spy_relative_3d": 0.0584,
-    "spy_relative_7d": 0.1533,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0145,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29379,19 +29359,9 @@
     "sector_group": null,
     "under_15_flag": true,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.1847,
-    "return_3d": 0.3118,
-    "return_7d": 0.3118,
-    "return_30d": null,
-    "spy_relative_1d": 0.1705,
-    "spy_relative_3d": 0.2813,
-    "spy_relative_7d": 0.2803,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0923,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29408,19 +29378,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0614,
-    "return_3d": 0.0663,
-    "return_7d": 0.5946,
-    "return_30d": null,
-    "spy_relative_1d": 0.0472,
-    "spy_relative_3d": 0.0358,
-    "spy_relative_7d": 0.5631,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0046,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29435,19 +29395,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0243,
-    "return_3d": 0.1727,
-    "return_7d": 0.299,
-    "return_30d": null,
-    "spy_relative_1d": 0.0101,
-    "spy_relative_3d": 0.1422,
-    "spy_relative_7d": 0.2675,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": 0.0,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29462,19 +29412,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.007,
-    "return_3d": 0.0508,
-    "return_7d": -0.0145,
-    "return_30d": null,
-    "spy_relative_1d": -0.0212,
-    "spy_relative_3d": 0.0203,
-    "spy_relative_7d": -0.046,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1237,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29489,19 +29429,9 @@
     "sector_group": null,
     "under_15_flag": true,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0609,
-    "return_3d": 0.0729,
-    "return_7d": 0.0696,
-    "return_30d": null,
-    "spy_relative_1d": 0.0467,
-    "spy_relative_3d": 0.0424,
-    "spy_relative_7d": 0.0381,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.03,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29516,19 +29446,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.025,
-    "return_3d": 0.033,
-    "return_7d": 0.0705,
-    "return_30d": null,
-    "spy_relative_1d": 0.0108,
-    "spy_relative_3d": 0.0025,
-    "spy_relative_7d": 0.039,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0072,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29545,19 +29465,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0037,
-    "return_3d": -0.0046,
-    "return_7d": -0.0203,
-    "return_30d": null,
-    "spy_relative_1d": -0.0179,
-    "spy_relative_3d": -0.0351,
-    "spy_relative_7d": -0.0518,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0252,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29572,19 +29482,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0568,
-    "return_3d": -0.0009,
-    "return_7d": 0.23,
-    "return_30d": null,
-    "spy_relative_1d": 0.0426,
-    "spy_relative_3d": -0.0314,
-    "spy_relative_7d": 0.1985,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1361,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29601,19 +29501,9 @@
     "alerts": [
       "Bullish consensus strengthening"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0025,
-    "return_3d": -0.0105,
-    "return_7d": -0.207,
-    "return_30d": null,
-    "spy_relative_1d": -0.0117,
-    "spy_relative_3d": -0.041,
-    "spy_relative_7d": -0.2385,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.209,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29628,19 +29518,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0188,
-    "return_3d": 0.0273,
-    "return_7d": 0.0183,
-    "return_30d": null,
-    "spy_relative_1d": -0.033,
-    "spy_relative_3d": -0.0032,
-    "spy_relative_7d": -0.0132,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0195,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29655,19 +29535,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0083,
-    "return_3d": 0.0302,
-    "return_7d": 0.1046,
-    "return_30d": null,
-    "spy_relative_1d": -0.0059,
-    "spy_relative_3d": -0.0003,
-    "spy_relative_7d": 0.0731,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0197,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29682,19 +29552,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0169,
-    "return_3d": -0.0152,
-    "return_7d": -0.0277,
-    "return_30d": null,
-    "spy_relative_1d": -0.0311,
-    "spy_relative_3d": -0.0457,
-    "spy_relative_7d": -0.0592,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0338,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29709,19 +29569,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0098,
-    "return_3d": -0.0196,
-    "return_7d": -0.014,
-    "return_30d": null,
-    "spy_relative_1d": -0.024,
-    "spy_relative_3d": -0.0501,
-    "spy_relative_7d": -0.0455,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0679,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29736,19 +29586,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0159,
-    "return_3d": 0.0315,
-    "return_7d": 0.0331,
-    "return_30d": null,
-    "spy_relative_1d": 0.0017,
-    "spy_relative_3d": 0.001,
-    "spy_relative_7d": 0.0016,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0041,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29763,19 +29603,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0098,
-    "return_3d": 0.007,
-    "return_7d": 0.007,
-    "return_30d": null,
-    "spy_relative_1d": -0.0044,
-    "spy_relative_3d": -0.0235,
-    "spy_relative_7d": -0.0245,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0228,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29790,19 +29620,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0246,
-    "return_3d": 0.0563,
-    "return_7d": 0.075,
-    "return_30d": null,
-    "spy_relative_1d": 0.0104,
-    "spy_relative_3d": 0.0258,
-    "spy_relative_7d": 0.0435,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0124,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29817,19 +29637,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0024,
-    "return_3d": 0.0092,
-    "return_7d": 0.0146,
-    "return_30d": null,
-    "spy_relative_1d": -0.0118,
-    "spy_relative_3d": -0.0213,
-    "spy_relative_7d": -0.0169,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0136,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29844,19 +29654,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0094,
-    "return_3d": -0.0501,
-    "return_7d": 0.0468,
-    "return_30d": null,
-    "spy_relative_1d": -0.0048,
-    "spy_relative_3d": -0.0806,
-    "spy_relative_7d": 0.0153,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0589,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29871,19 +29671,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0038,
-    "return_3d": 0.0373,
-    "return_7d": 0.0221,
-    "return_30d": null,
-    "spy_relative_1d": -0.0104,
-    "spy_relative_3d": 0.0068,
-    "spy_relative_7d": -0.0094,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0207,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29898,19 +29688,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.007,
-    "return_3d": 0.0053,
-    "return_7d": -0.0103,
-    "return_30d": null,
-    "spy_relative_1d": -0.0212,
-    "spy_relative_3d": -0.0252,
-    "spy_relative_7d": -0.0418,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0197,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-07-31",
@@ -29927,19 +29707,9 @@
     "alerts": [
       "Analyst upside above 20%"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.1164,
-    "return_3d": 0.1501,
-    "return_7d": 0.0148,
-    "return_30d": null,
-    "spy_relative_1d": 0.1022,
-    "spy_relative_3d": 0.1196,
-    "spy_relative_7d": -0.0167,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1844,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -29957,19 +29727,9 @@
       "Attention acceleration above 3x",
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.034,
-    "return_3d": -0.0248,
-    "return_7d": -0.0081,
-    "return_30d": null,
-    "spy_relative_1d": 0.016,
-    "spy_relative_3d": -0.0392,
-    "spy_relative_7d": -0.0277,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0569,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -29986,19 +29746,9 @@
     "alerts": [
       "Attention acceleration above 3x"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0,
-    "return_3d": -0.0123,
-    "return_7d": -0.0215,
-    "return_30d": null,
-    "spy_relative_1d": -0.018,
-    "spy_relative_3d": -0.0267,
-    "spy_relative_7d": -0.0411,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0349,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30015,19 +29765,9 @@
     "alerts": [
       "Market confirmation improving"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0277,
-    "return_3d": -0.0458,
-    "return_7d": 0.0986,
-    "return_30d": null,
-    "spy_relative_1d": 0.0097,
-    "spy_relative_3d": -0.0602,
-    "spy_relative_7d": 0.079,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0715,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30042,19 +29782,9 @@
     "sector_group": "AI / software",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0111,
-    "return_3d": -0.0422,
-    "return_7d": -0.0802,
-    "return_30d": null,
-    "spy_relative_1d": -0.0069,
-    "spy_relative_3d": -0.0566,
-    "spy_relative_7d": -0.0998,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0903,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30071,19 +29801,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0272,
-    "return_3d": 0.0272,
-    "return_7d": 0.0428,
-    "return_30d": null,
-    "spy_relative_1d": 0.0092,
-    "spy_relative_3d": 0.0128,
-    "spy_relative_7d": 0.0232,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.036,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30100,19 +29820,9 @@
     "alerts": [
       "Market confirmation improving"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.034,
-    "return_3d": 0.0208,
-    "return_7d": 0.0338,
-    "return_30d": null,
-    "spy_relative_1d": 0.016,
-    "spy_relative_3d": 0.0064,
-    "spy_relative_7d": 0.0142,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0127,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30129,19 +29839,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0391,
-    "return_3d": 0.0315,
-    "return_7d": 0.0502,
-    "return_30d": null,
-    "spy_relative_1d": 0.0211,
-    "spy_relative_3d": 0.0171,
-    "spy_relative_7d": 0.0306,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0106,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30156,19 +29856,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0448,
-    "return_3d": 0.0487,
-    "return_7d": 0.0863,
-    "return_30d": null,
-    "spy_relative_1d": 0.0268,
-    "spy_relative_3d": 0.0343,
-    "spy_relative_7d": 0.0667,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1011,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30186,19 +29876,9 @@
       "Market confirmation improving",
       "Bullish consensus strengthening"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0082,
-    "return_3d": -0.1094,
-    "return_7d": -0.1378,
-    "return_30d": null,
-    "spy_relative_1d": -0.0098,
-    "spy_relative_3d": -0.1238,
-    "spy_relative_7d": -0.1574,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1448,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30215,19 +29895,9 @@
     "alerts": [
       "Attention acceleration above 3x"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0587,
-    "return_3d": 0.0099,
-    "return_7d": 0.0095,
-    "return_30d": null,
-    "spy_relative_1d": -0.0767,
-    "spy_relative_3d": -0.0045,
-    "spy_relative_7d": -0.0101,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0587,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30242,19 +29912,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0817,
-    "return_3d": 0.0057,
-    "return_7d": 0.0819,
-    "return_30d": null,
-    "spy_relative_1d": 0.0637,
-    "spy_relative_3d": -0.0087,
-    "spy_relative_7d": 0.0623,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1237,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30271,19 +29931,9 @@
     "alerts": [
       "Bullish consensus strengthening"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0246,
-    "return_3d": -0.0062,
-    "return_7d": 0.0431,
-    "return_30d": null,
-    "spy_relative_1d": 0.0066,
-    "spy_relative_3d": -0.0206,
-    "spy_relative_7d": 0.0235,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.03,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30301,19 +29951,9 @@
       "Market confirmation improving",
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0319,
-    "return_3d": 0.0319,
-    "return_7d": 0.0032,
-    "return_30d": null,
-    "spy_relative_1d": 0.0139,
-    "spy_relative_3d": 0.0175,
-    "spy_relative_7d": -0.0164,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0338,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30330,19 +29970,9 @@
     "alerts": [
       "Market confirmation improving"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0059,
-    "return_3d": -0.0223,
-    "return_7d": 0.0118,
-    "return_30d": null,
-    "spy_relative_1d": -0.0239,
-    "spy_relative_3d": -0.0367,
-    "spy_relative_7d": -0.0078,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0373,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30357,19 +29987,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.1084,
-    "return_3d": -0.0229,
-    "return_7d": 0.0437,
-    "return_30d": null,
-    "spy_relative_1d": 0.0904,
-    "spy_relative_3d": -0.0373,
-    "spy_relative_7d": 0.0241,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1509,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30386,19 +30006,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0002,
-    "return_3d": 0.0087,
-    "return_7d": -0.0197,
-    "return_30d": null,
-    "spy_relative_1d": -0.0178,
-    "spy_relative_3d": -0.0057,
-    "spy_relative_7d": -0.0393,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0282,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30413,19 +30023,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.018,
-    "return_3d": 0.0144,
-    "return_7d": 0.0196,
-    "return_30d": null,
-    "spy_relative_1d": 0.0,
-    "spy_relative_3d": 0.0,
-    "spy_relative_7d": 0.0,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0036,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30440,19 +30040,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0943,
-    "return_3d": 0.0034,
-    "return_7d": 0.2761,
-    "return_30d": null,
-    "spy_relative_1d": 0.0763,
-    "spy_relative_3d": -0.011,
-    "spy_relative_7d": 0.2565,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1361,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30470,19 +30060,9 @@
       "Analyst upside above 20%",
       "Market confirmation improving"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0619,
-    "return_3d": -0.1068,
-    "return_7d": 0.2193,
-    "return_30d": null,
-    "spy_relative_1d": 0.0439,
-    "spy_relative_3d": -0.1212,
-    "spy_relative_7d": 0.1997,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1844,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30497,19 +30077,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0716,
-    "return_3d": -0.005,
-    "return_7d": 0.2562,
-    "return_30d": null,
-    "spy_relative_1d": 0.0536,
-    "spy_relative_3d": -0.0194,
-    "spy_relative_7d": 0.2366,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0715,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30526,19 +30096,9 @@
     "alerts": [
       "Market confirmation improving"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0232,
-    "return_3d": -0.0414,
-    "return_7d": -0.0589,
-    "return_30d": null,
-    "spy_relative_1d": -0.0412,
-    "spy_relative_3d": -0.0558,
-    "spy_relative_7d": -0.0785,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0589,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30553,19 +30113,9 @@
     "sector_group": "Semiconductors",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0256,
-    "return_3d": 0.0598,
-    "return_7d": 0.0844,
-    "return_30d": null,
-    "spy_relative_1d": 0.0076,
-    "spy_relative_3d": 0.0454,
-    "spy_relative_7d": 0.0648,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0288,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30583,19 +30133,9 @@
       "Analyst upside above 20%",
       "Market confirmation improving"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0106,
-    "return_3d": 0.025,
-    "return_7d": 0.0098,
-    "return_30d": null,
-    "spy_relative_1d": -0.0074,
-    "spy_relative_3d": 0.0106,
-    "spy_relative_7d": -0.0098,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0269,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30610,19 +30150,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.1596,
-    "return_3d": -0.0011,
-    "return_7d": 0.1414,
-    "return_30d": null,
-    "spy_relative_1d": 0.1416,
-    "spy_relative_3d": -0.0155,
-    "spy_relative_7d": 0.1218,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.2393,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30637,19 +30167,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0904,
-    "return_3d": 0.0593,
-    "return_7d": 0.0954,
-    "return_30d": null,
-    "spy_relative_1d": 0.0724,
-    "spy_relative_3d": 0.0449,
-    "spy_relative_7d": 0.0758,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0555,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30664,19 +30184,9 @@
     "sector_group": "Semiconductors",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0762,
-    "return_3d": 0.0627,
-    "return_7d": 0.0986,
-    "return_30d": null,
-    "spy_relative_1d": 0.0582,
-    "spy_relative_3d": 0.0483,
-    "spy_relative_7d": 0.079,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.036,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30693,19 +30203,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0735,
-    "return_3d": 0.0061,
-    "return_7d": 0.0718,
-    "return_30d": null,
-    "spy_relative_1d": 0.0555,
-    "spy_relative_3d": -0.0083,
-    "spy_relative_7d": 0.0522,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0964,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30720,19 +30220,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0046,
-    "return_3d": -0.0206,
-    "return_7d": -0.0098,
-    "return_30d": null,
-    "spy_relative_1d": -0.0226,
-    "spy_relative_3d": -0.035,
-    "spy_relative_7d": -0.0294,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0269,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30747,19 +30237,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0606,
-    "return_3d": 0.0243,
-    "return_7d": 0.0589,
-    "return_30d": null,
-    "spy_relative_1d": 0.0426,
-    "spy_relative_3d": 0.0099,
-    "spy_relative_7d": 0.0393,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.078,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30774,19 +30254,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0989,
-    "return_3d": 0.0653,
-    "return_7d": 0.0934,
-    "return_30d": null,
-    "spy_relative_1d": 0.0809,
-    "spy_relative_3d": 0.0509,
-    "spy_relative_7d": 0.0738,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0537,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30801,19 +30271,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0495,
-    "return_3d": 0.0947,
-    "return_7d": 0.1427,
-    "return_30d": null,
-    "spy_relative_1d": -0.0675,
-    "spy_relative_3d": 0.0803,
-    "spy_relative_7d": 0.1231,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1671,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30828,19 +30288,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.1944,
-    "return_3d": 0.1271,
-    "return_7d": 0.2529,
-    "return_30d": null,
-    "spy_relative_1d": 0.1764,
-    "spy_relative_3d": 0.1127,
-    "spy_relative_7d": 0.2333,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0563,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30857,19 +30307,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0348,
-    "return_3d": 0.0219,
-    "return_7d": 0.056,
-    "return_30d": null,
-    "spy_relative_1d": 0.0168,
-    "spy_relative_3d": 0.0075,
-    "spy_relative_7d": 0.0364,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0125,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30886,19 +30326,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0117,
-    "return_3d": -0.0064,
-    "return_7d": 0.0329,
-    "return_30d": null,
-    "spy_relative_1d": -0.0063,
-    "spy_relative_3d": -0.0208,
-    "spy_relative_7d": 0.0133,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0277,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30913,19 +30343,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0217,
-    "return_3d": -0.0433,
-    "return_7d": 0.0274,
-    "return_30d": null,
-    "spy_relative_1d": -0.0397,
-    "spy_relative_3d": -0.0577,
-    "spy_relative_7d": 0.0078,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0589,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30940,19 +30360,9 @@
     "sector_group": null,
     "under_15_flag": true,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0549,
-    "return_3d": -0.0392,
-    "return_7d": -0.102,
-    "return_30d": null,
-    "spy_relative_1d": -0.0729,
-    "spy_relative_3d": -0.0536,
-    "spy_relative_7d": -0.1216,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1098,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30967,19 +30377,9 @@
     "sector_group": "AI / software",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.2945,
-    "return_3d": 0.2409,
-    "return_7d": 0.3612,
-    "return_30d": null,
-    "spy_relative_1d": 0.2765,
-    "spy_relative_3d": 0.2265,
-    "spy_relative_7d": 0.3416,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0414,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -30994,19 +30394,9 @@
     "sector_group": null,
     "under_15_flag": true,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0992,
-    "return_3d": 0.1235,
-    "return_7d": -0.0081,
-    "return_30d": null,
-    "spy_relative_1d": 0.0812,
-    "spy_relative_3d": 0.1091,
-    "spy_relative_7d": -0.0277,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1624,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -31021,19 +30411,9 @@
     "sector_group": "Space / aerospace",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0575,
-    "return_3d": 0.0744,
-    "return_7d": 0.1525,
-    "return_30d": null,
-    "spy_relative_1d": 0.0395,
-    "spy_relative_3d": 0.06,
-    "spy_relative_7d": 0.1329,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.034,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -31050,19 +30430,9 @@
     "alerts": [
       "Market confirmation improving"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0039,
-    "return_3d": -0.0006,
-    "return_7d": -0.0193,
-    "return_30d": null,
-    "spy_relative_1d": -0.0219,
-    "spy_relative_3d": -0.015,
-    "spy_relative_7d": -0.0389,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0338,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -31094,19 +30464,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0464,
-    "return_3d": -0.158,
-    "return_7d": -0.0216,
-    "return_30d": null,
-    "spy_relative_1d": 0.0284,
-    "spy_relative_3d": -0.1724,
-    "spy_relative_7d": -0.0412,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.1953,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -31123,19 +30483,9 @@
     "alerts": [
       "Analyst upside above 20%"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.1069,
-    "return_3d": 0.0605,
-    "return_7d": 0.1699,
-    "return_30d": null,
-    "spy_relative_1d": 0.0889,
-    "spy_relative_3d": 0.0461,
-    "spy_relative_7d": 0.1503,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0442,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -31150,19 +30500,9 @@
     "sector_group": "EV / clean energy",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0164,
-    "return_3d": -0.0079,
-    "return_7d": 0.0169,
-    "return_30d": null,
-    "spy_relative_1d": -0.0016,
-    "spy_relative_3d": -0.0223,
-    "spy_relative_7d": -0.0027,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0239,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -31179,19 +30519,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0428,
-    "return_3d": 0.0436,
-    "return_7d": 0.1702,
-    "return_30d": null,
-    "spy_relative_1d": 0.0248,
-    "spy_relative_3d": 0.0292,
-    "spy_relative_7d": 0.1506,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0148,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -31206,19 +30536,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0333,
-    "return_3d": -0.1736,
-    "return_7d": -0.2521,
-    "return_30d": null,
-    "spy_relative_1d": 0.0153,
-    "spy_relative_3d": -0.188,
-    "spy_relative_7d": -0.2717,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.2762,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -31233,19 +30553,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0265,
-    "return_3d": 0.0727,
-    "return_7d": 0.1067,
-    "return_30d": null,
-    "spy_relative_1d": 0.0085,
-    "spy_relative_3d": 0.0583,
-    "spy_relative_7d": 0.0871,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.016,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -31260,19 +30570,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0405,
-    "return_3d": -0.1436,
-    "return_7d": -0.1387,
-    "return_30d": null,
-    "spy_relative_1d": 0.0225,
-    "spy_relative_3d": -0.158,
-    "spy_relative_7d": -0.1583,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.2083,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -31287,19 +30587,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0263,
-    "return_3d": 0.0646,
-    "return_7d": 0.1258,
-    "return_30d": null,
-    "spy_relative_1d": 0.0083,
-    "spy_relative_3d": 0.0502,
-    "spy_relative_7d": 0.1062,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0145,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-01",
@@ -31314,19 +30604,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0604,
-    "return_3d": -0.0214,
-    "return_7d": 0.0563,
-    "return_30d": null,
-    "spy_relative_1d": 0.0424,
-    "spy_relative_3d": -0.0358,
-    "spy_relative_7d": 0.0367,
-    "spy_relative_30d": null,
-    "max_drawdown_7d": -0.0771,
-    "max_drawdown_30d": null
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31343,19 +30623,9 @@
     "alerts": [
       "Attention acceleration above 3x"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.034,
-    "return_3d": -0.0248,
-    "return_7d": -0.0081,
-    "return_30d": 0.0318,
-    "spy_relative_1d": 0.016,
-    "spy_relative_3d": -0.0392,
-    "spy_relative_7d": -0.0277,
-    "spy_relative_30d": 0.0322,
-    "max_drawdown_7d": -0.0569,
-    "max_drawdown_30d": -0.1878
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31373,19 +30643,9 @@
       "Attention acceleration above 3x",
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.116,
-    "return_3d": 0.0931,
-    "return_7d": 0.0901,
-    "return_30d": 0.0458,
-    "spy_relative_1d": 0.098,
-    "spy_relative_3d": 0.0787,
-    "spy_relative_7d": 0.0705,
-    "spy_relative_30d": 0.0462,
-    "max_drawdown_7d": -0.0383,
-    "max_drawdown_30d": -0.0854
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31404,19 +30664,9 @@
       "Analyst upside above 20%",
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.2945,
-    "return_3d": 0.2409,
-    "return_7d": 0.3612,
-    "return_30d": 0.3733,
-    "spy_relative_1d": 0.2765,
-    "spy_relative_3d": 0.2265,
-    "spy_relative_7d": 0.3416,
-    "spy_relative_30d": 0.3737,
-    "max_drawdown_7d": -0.0414,
-    "max_drawdown_30d": -0.1101
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31431,19 +30681,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0448,
-    "return_3d": 0.0487,
-    "return_7d": 0.0863,
-    "return_30d": 0.1879,
-    "spy_relative_1d": 0.0268,
-    "spy_relative_3d": 0.0343,
-    "spy_relative_7d": 0.0667,
-    "spy_relative_30d": 0.1883,
-    "max_drawdown_7d": -0.1011,
-    "max_drawdown_30d": -0.1506
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31458,19 +30698,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.1084,
-    "return_3d": -0.0229,
-    "return_7d": 0.0437,
-    "return_30d": 0.1886,
-    "spy_relative_1d": 0.0904,
-    "spy_relative_3d": -0.0373,
-    "spy_relative_7d": 0.0241,
-    "spy_relative_30d": 0.189,
-    "max_drawdown_7d": -0.1509,
-    "max_drawdown_30d": -0.1713
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31487,19 +30717,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0232,
-    "return_3d": -0.0414,
-    "return_7d": -0.0589,
-    "return_30d": -0.1253,
-    "spy_relative_1d": -0.0412,
-    "spy_relative_3d": -0.0558,
-    "spy_relative_7d": -0.0785,
-    "spy_relative_30d": -0.1249,
-    "max_drawdown_7d": -0.0589,
-    "max_drawdown_30d": -0.1253
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31516,19 +30736,9 @@
     "alerts": [
       "Attention acceleration above 3x"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0587,
-    "return_3d": 0.0099,
-    "return_7d": 0.0095,
-    "return_30d": 0.0168,
-    "spy_relative_1d": -0.0767,
-    "spy_relative_3d": -0.0045,
-    "spy_relative_7d": -0.0101,
-    "spy_relative_30d": 0.0172,
-    "max_drawdown_7d": -0.0587,
-    "max_drawdown_30d": -0.0587
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31543,19 +30753,9 @@
     "sector_group": "Space / aerospace",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0575,
-    "return_3d": 0.0744,
-    "return_7d": 0.1525,
-    "return_30d": -0.0977,
-    "spy_relative_1d": 0.0395,
-    "spy_relative_3d": 0.06,
-    "spy_relative_7d": 0.1329,
-    "spy_relative_30d": -0.0973,
-    "max_drawdown_7d": -0.034,
-    "max_drawdown_30d": -0.252
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31572,19 +30772,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0272,
-    "return_3d": 0.0272,
-    "return_7d": 0.0428,
-    "return_30d": -0.1128,
-    "spy_relative_1d": 0.0092,
-    "spy_relative_3d": 0.0128,
-    "spy_relative_7d": 0.0232,
-    "spy_relative_30d": -0.1124,
-    "max_drawdown_7d": -0.036,
-    "max_drawdown_30d": -0.2593
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31599,19 +30789,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.1987,
-    "return_3d": 0.1338,
-    "return_7d": 0.2181,
-    "return_30d": -0.1233,
-    "spy_relative_1d": 0.1807,
-    "spy_relative_3d": 0.1194,
-    "spy_relative_7d": 0.1985,
-    "spy_relative_30d": -0.1229,
-    "max_drawdown_7d": -0.0731,
-    "max_drawdown_30d": -0.3326
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31626,19 +30806,9 @@
     "sector_group": null,
     "under_15_flag": true,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0246,
-    "return_3d": -0.0062,
-    "return_7d": 0.0431,
-    "return_30d": 0.1785,
-    "spy_relative_1d": 0.0066,
-    "spy_relative_3d": -0.0206,
-    "spy_relative_7d": 0.0235,
-    "spy_relative_30d": 0.1789,
-    "max_drawdown_7d": -0.03,
-    "max_drawdown_30d": -0.105
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31656,19 +30826,9 @@
       "Analyst upside above 20%",
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.07,
-    "return_3d": 0.0096,
-    "return_7d": -0.0035,
-    "return_30d": 0.0404,
-    "spy_relative_1d": 0.052,
-    "spy_relative_3d": -0.0048,
-    "spy_relative_7d": -0.0231,
-    "spy_relative_30d": 0.0408,
-    "max_drawdown_7d": -0.0945,
-    "max_drawdown_30d": -0.1204
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31683,19 +30843,9 @@
     "sector_group": "AI / software",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0106,
-    "return_3d": 0.025,
-    "return_7d": 0.0098,
-    "return_30d": 0.0213,
-    "spy_relative_1d": -0.0074,
-    "spy_relative_3d": 0.0106,
-    "spy_relative_7d": -0.0098,
-    "spy_relative_30d": 0.0217,
-    "max_drawdown_7d": -0.0269,
-    "max_drawdown_30d": -0.0508
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31714,19 +30864,9 @@
       "Analyst upside above 20%",
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0604,
-    "return_3d": 0.0553,
-    "return_7d": 0.1379,
-    "return_30d": -0.2559,
-    "spy_relative_1d": 0.0424,
-    "spy_relative_3d": 0.0409,
-    "spy_relative_7d": 0.1183,
-    "spy_relative_30d": -0.2555,
-    "max_drawdown_7d": -0.0347,
-    "max_drawdown_30d": -0.3527
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31743,19 +30883,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0319,
-    "return_3d": 0.0319,
-    "return_7d": 0.0032,
-    "return_30d": 0.1054,
-    "spy_relative_1d": 0.0139,
-    "spy_relative_3d": 0.0175,
-    "spy_relative_7d": -0.0164,
-    "spy_relative_30d": 0.1058,
-    "max_drawdown_7d": -0.0338,
-    "max_drawdown_30d": -0.1262
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31773,19 +30903,9 @@
       "Bullish consensus strengthening",
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0111,
-    "return_3d": -0.0422,
-    "return_7d": -0.0802,
-    "return_30d": -0.0758,
-    "spy_relative_1d": -0.0069,
-    "spy_relative_3d": -0.0566,
-    "spy_relative_7d": -0.0998,
-    "spy_relative_30d": -0.0754,
-    "max_drawdown_7d": -0.0903,
-    "max_drawdown_30d": -0.1239
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31803,19 +30923,9 @@
       "Attention acceleration above 3x",
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0049,
-    "return_3d": 0.0725,
-    "return_7d": 0.0722,
-    "return_30d": -0.0708,
-    "spy_relative_1d": -0.0229,
-    "spy_relative_3d": 0.0581,
-    "spy_relative_7d": 0.0526,
-    "spy_relative_30d": -0.0704,
-    "max_drawdown_7d": -0.0125,
-    "max_drawdown_30d": -0.1369
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31832,19 +30942,9 @@
     "alerts": [
       "Analyst upside above 20%"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0619,
-    "return_3d": -0.1068,
-    "return_7d": 0.2193,
-    "return_30d": -0.0245,
-    "spy_relative_1d": 0.0439,
-    "spy_relative_3d": -0.1212,
-    "spy_relative_7d": 0.1997,
-    "spy_relative_30d": -0.0241,
-    "max_drawdown_7d": -0.1844,
-    "max_drawdown_30d": -0.2814
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31861,19 +30961,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0079,
-    "return_3d": 0.0089,
-    "return_7d": -0.0273,
-    "return_30d": 0.1249,
-    "spy_relative_1d": -0.0101,
-    "spy_relative_3d": -0.0055,
-    "spy_relative_7d": -0.0469,
-    "spy_relative_30d": 0.1253,
-    "max_drawdown_7d": -0.0359,
-    "max_drawdown_30d": -0.0707
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31890,19 +30980,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0077,
-    "return_3d": -0.0426,
-    "return_7d": -0.0808,
-    "return_30d": -0.0827,
-    "spy_relative_1d": -0.0103,
-    "spy_relative_3d": -0.057,
-    "spy_relative_7d": -0.1004,
-    "spy_relative_30d": -0.0823,
-    "max_drawdown_7d": -0.0879,
-    "max_drawdown_30d": -0.1246
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31919,19 +30999,9 @@
     "alerts": [
       "Analyst upside above 20%"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0762,
-    "return_3d": 0.0627,
-    "return_7d": 0.0986,
-    "return_30d": 0.1183,
-    "spy_relative_1d": 0.0582,
-    "spy_relative_3d": 0.0483,
-    "spy_relative_7d": 0.079,
-    "spy_relative_30d": 0.1187,
-    "max_drawdown_7d": -0.036,
-    "max_drawdown_30d": -0.1009
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31946,19 +31016,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0716,
-    "return_3d": -0.005,
-    "return_7d": 0.2562,
-    "return_30d": -0.0564,
-    "spy_relative_1d": 0.0536,
-    "spy_relative_3d": -0.0194,
-    "spy_relative_7d": 0.2366,
-    "spy_relative_30d": -0.056,
-    "max_drawdown_7d": -0.0715,
-    "max_drawdown_30d": -0.2489
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -31973,19 +31033,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.034,
-    "return_3d": 0.0208,
-    "return_7d": 0.0338,
-    "return_30d": 0.0064,
-    "spy_relative_1d": 0.016,
-    "spy_relative_3d": 0.0064,
-    "spy_relative_7d": 0.0142,
-    "spy_relative_30d": 0.0068,
-    "max_drawdown_7d": -0.0127,
-    "max_drawdown_30d": -0.0376
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32000,19 +31050,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0097,
-    "return_3d": -0.0133,
-    "return_7d": 0.001,
-    "return_30d": -0.0069,
-    "spy_relative_1d": -0.0083,
-    "spy_relative_3d": -0.0277,
-    "spy_relative_7d": -0.0186,
-    "spy_relative_30d": -0.0065,
-    "max_drawdown_7d": -0.0228,
-    "max_drawdown_30d": -0.0585
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32027,19 +31067,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.1009,
-    "return_3d": 0.0599,
-    "return_7d": 0.0977,
-    "return_30d": -0.0009,
-    "spy_relative_1d": 0.0829,
-    "spy_relative_3d": 0.0455,
-    "spy_relative_7d": 0.0781,
-    "spy_relative_30d": -0.0005,
-    "max_drawdown_7d": -0.0373,
-    "max_drawdown_30d": -0.1199
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32054,19 +31084,9 @@
     "sector_group": "AI / software",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0274,
-    "return_3d": 0.0114,
-    "return_7d": 0.0806,
-    "return_30d": -0.0106,
-    "spy_relative_1d": 0.0094,
-    "spy_relative_3d": -0.003,
-    "spy_relative_7d": 0.061,
-    "spy_relative_30d": -0.0102,
-    "max_drawdown_7d": -0.0369,
-    "max_drawdown_30d": -0.1364
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32083,19 +31103,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0002,
-    "return_3d": 0.0087,
-    "return_7d": -0.0197,
-    "return_30d": 0.004,
-    "spy_relative_1d": -0.0178,
-    "spy_relative_3d": -0.0057,
-    "spy_relative_7d": -0.0393,
-    "spy_relative_30d": 0.0044,
-    "max_drawdown_7d": -0.0282,
-    "max_drawdown_30d": -0.0575
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32112,19 +31122,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.1749,
-    "return_3d": 0.0711,
-    "return_7d": 0.2095,
-    "return_30d": 0.4529,
-    "spy_relative_1d": 0.1569,
-    "spy_relative_3d": 0.0567,
-    "spy_relative_7d": 0.1899,
-    "spy_relative_30d": 0.4533,
-    "max_drawdown_7d": -0.0985,
-    "max_drawdown_30d": -0.1771
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32139,19 +31139,9 @@
     "sector_group": "Semiconductors",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0256,
-    "return_3d": 0.0598,
-    "return_7d": 0.0844,
-    "return_30d": 0.0279,
-    "spy_relative_1d": 0.0076,
-    "spy_relative_3d": 0.0454,
-    "spy_relative_7d": 0.0648,
-    "spy_relative_30d": 0.0283,
-    "max_drawdown_7d": -0.0288,
-    "max_drawdown_30d": -0.0832
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32166,19 +31156,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0263,
-    "return_3d": 0.0646,
-    "return_7d": 0.1258,
-    "return_30d": 0.0966,
-    "spy_relative_1d": 0.0083,
-    "spy_relative_3d": 0.0502,
-    "spy_relative_7d": 0.1062,
-    "spy_relative_30d": 0.097,
-    "max_drawdown_7d": -0.0145,
-    "max_drawdown_30d": -0.0945
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32193,19 +31173,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0346,
-    "return_3d": 0.0277,
-    "return_7d": 0.0941,
-    "return_30d": 0.2427,
-    "spy_relative_1d": 0.0166,
-    "spy_relative_3d": 0.0133,
-    "spy_relative_7d": 0.0745,
-    "spy_relative_30d": 0.2431,
-    "max_drawdown_7d": -0.0204,
-    "max_drawdown_30d": -0.1141
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32222,19 +31192,9 @@
     "alerts": [
       "Analyst upside above 20%"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0082,
-    "return_3d": -0.1094,
-    "return_7d": -0.1378,
-    "return_30d": -0.0742,
-    "spy_relative_1d": -0.0098,
-    "spy_relative_3d": -0.1238,
-    "spy_relative_7d": -0.1574,
-    "spy_relative_30d": -0.0738,
-    "max_drawdown_7d": -0.1448,
-    "max_drawdown_30d": -0.1448
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32249,19 +31209,9 @@
     "sector_group": null,
     "under_15_flag": true,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0549,
-    "return_3d": -0.0392,
-    "return_7d": -0.102,
-    "return_30d": -0.1529,
-    "spy_relative_1d": -0.0729,
-    "spy_relative_3d": -0.0536,
-    "spy_relative_7d": -0.1216,
-    "spy_relative_30d": -0.1525,
-    "max_drawdown_7d": -0.1098,
-    "max_drawdown_30d": -0.1647
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32278,19 +31228,9 @@
     "alerts": [
       "Analyst upside above 20%"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0277,
-    "return_3d": -0.0458,
-    "return_7d": 0.0986,
-    "return_30d": 0.046,
-    "spy_relative_1d": 0.0097,
-    "spy_relative_3d": -0.0602,
-    "spy_relative_7d": 0.079,
-    "spy_relative_30d": 0.0464,
-    "max_drawdown_7d": -0.0715,
-    "max_drawdown_30d": -0.2105
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32307,19 +31247,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0272,
-    "return_3d": 0.056,
-    "return_7d": 0.171,
-    "return_30d": 0.2927,
-    "spy_relative_1d": 0.0092,
-    "spy_relative_3d": 0.0416,
-    "spy_relative_7d": 0.1514,
-    "spy_relative_30d": 0.2931,
-    "max_drawdown_7d": 0.0,
-    "max_drawdown_30d": -0.0871
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32334,19 +31264,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.2025,
-    "return_3d": -0.1567,
-    "return_7d": -0.2281,
-    "return_30d": -0.0373,
-    "spy_relative_1d": -0.2205,
-    "spy_relative_3d": -0.1711,
-    "spy_relative_7d": -0.2477,
-    "spy_relative_30d": -0.0369,
-    "max_drawdown_7d": -0.2281,
-    "max_drawdown_30d": -0.2773
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32361,19 +31281,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0817,
-    "return_3d": 0.0057,
-    "return_7d": 0.0819,
-    "return_30d": 0.225,
-    "spy_relative_1d": 0.0637,
-    "spy_relative_3d": -0.0087,
-    "spy_relative_7d": 0.0623,
-    "spy_relative_30d": 0.2254,
-    "max_drawdown_7d": -0.1237,
-    "max_drawdown_30d": -0.1237
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32388,19 +31298,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0604,
-    "return_3d": -0.0214,
-    "return_7d": 0.0563,
-    "return_30d": -0.2058,
-    "spy_relative_1d": 0.0424,
-    "spy_relative_3d": -0.0358,
-    "spy_relative_7d": 0.0367,
-    "spy_relative_30d": -0.2054,
-    "max_drawdown_7d": -0.0771,
-    "max_drawdown_30d": -0.251
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32415,19 +31315,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0217,
-    "return_3d": -0.0433,
-    "return_7d": 0.0274,
-    "return_30d": 0.0644,
-    "spy_relative_1d": -0.0397,
-    "spy_relative_3d": -0.0577,
-    "spy_relative_7d": 0.0078,
-    "spy_relative_30d": 0.0648,
-    "max_drawdown_7d": -0.0589,
-    "max_drawdown_30d": -0.0589
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32442,19 +31332,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0023,
-    "return_3d": -0.1414,
-    "return_7d": -0.1523,
-    "return_30d": -0.0494,
-    "spy_relative_1d": -0.0157,
-    "spy_relative_3d": -0.1558,
-    "spy_relative_7d": -0.1719,
-    "spy_relative_30d": -0.049,
-    "max_drawdown_7d": -0.1596,
-    "max_drawdown_30d": -0.1596
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32469,19 +31349,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0739,
-    "return_3d": 0.0224,
-    "return_7d": 0.1634,
-    "return_30d": -0.0463,
-    "spy_relative_1d": 0.0559,
-    "spy_relative_3d": 0.008,
-    "spy_relative_7d": 0.1438,
-    "spy_relative_30d": -0.0459,
-    "max_drawdown_7d": -0.0479,
-    "max_drawdown_30d": -0.2154
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32496,19 +31366,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0117,
-    "return_3d": 0.0416,
-    "return_7d": 0.0395,
-    "return_30d": -0.0402,
-    "spy_relative_1d": -0.0063,
-    "spy_relative_3d": 0.0272,
-    "spy_relative_7d": 0.0199,
-    "spy_relative_30d": -0.0398,
-    "max_drawdown_7d": -0.0092,
-    "max_drawdown_30d": -0.0794
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32525,19 +31385,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0271,
-    "return_3d": 0.0044,
-    "return_7d": 0.0396,
-    "return_30d": 0.3748,
-    "spy_relative_1d": 0.0091,
-    "spy_relative_3d": -0.01,
-    "spy_relative_7d": 0.02,
-    "spy_relative_30d": 0.3752,
-    "max_drawdown_7d": -0.0322,
-    "max_drawdown_30d": -0.081
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32554,19 +31404,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0072,
-    "return_3d": 0.0215,
-    "return_7d": 0.0381,
-    "return_30d": 0.1575,
-    "spy_relative_1d": -0.0108,
-    "spy_relative_3d": 0.0071,
-    "spy_relative_7d": 0.0185,
-    "spy_relative_30d": 0.1579,
-    "max_drawdown_7d": -0.0155,
-    "max_drawdown_30d": -0.1037
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32581,19 +31421,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0333,
-    "return_3d": -0.1736,
-    "return_7d": -0.2521,
-    "return_30d": -0.1839,
-    "spy_relative_1d": 0.0153,
-    "spy_relative_3d": -0.188,
-    "spy_relative_7d": -0.2717,
-    "spy_relative_30d": -0.1835,
-    "max_drawdown_7d": -0.2762,
-    "max_drawdown_30d": -0.2886
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32608,19 +31438,9 @@
     "sector_group": "Semiconductors",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0661,
-    "return_3d": 0.0723,
-    "return_7d": 0.0607,
-    "return_30d": -0.135,
-    "spy_relative_1d": 0.0481,
-    "spy_relative_3d": 0.0579,
-    "spy_relative_7d": 0.0411,
-    "spy_relative_30d": -0.1346,
-    "max_drawdown_7d": -0.0274,
-    "max_drawdown_30d": -0.2069
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32635,19 +31455,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0405,
-    "return_3d": -0.1436,
-    "return_7d": -0.1387,
-    "return_30d": -0.2184,
-    "spy_relative_1d": 0.0225,
-    "spy_relative_3d": -0.158,
-    "spy_relative_7d": -0.1583,
-    "spy_relative_30d": -0.218,
-    "max_drawdown_7d": -0.2083,
-    "max_drawdown_30d": -0.2488
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32664,19 +31474,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0116,
-    "return_3d": 0.033,
-    "return_7d": 0.023,
-    "return_30d": -0.0679,
-    "spy_relative_1d": -0.0064,
-    "spy_relative_3d": 0.0186,
-    "spy_relative_7d": 0.0034,
-    "spy_relative_30d": -0.0675,
-    "max_drawdown_7d": -0.013,
-    "max_drawdown_30d": -0.1605
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32691,19 +31491,9 @@
     "sector_group": "Space / aerospace",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.1069,
-    "return_3d": 0.0605,
-    "return_7d": 0.1699,
-    "return_30d": -0.0748,
-    "spy_relative_1d": 0.0889,
-    "spy_relative_3d": 0.0461,
-    "spy_relative_7d": 0.1503,
-    "spy_relative_30d": -0.0744,
-    "max_drawdown_7d": -0.0442,
-    "max_drawdown_30d": -0.2491
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-02",
@@ -32718,19 +31508,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0262,
-    "return_3d": 0.0461,
-    "return_7d": 0.0962,
-    "return_30d": -0.1079,
-    "spy_relative_1d": 0.0082,
-    "spy_relative_3d": 0.0317,
-    "spy_relative_7d": 0.0766,
-    "spy_relative_30d": -0.1075,
-    "max_drawdown_7d": -0.0282,
-    "max_drawdown_30d": -0.2014
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -32749,19 +31529,9 @@
       "Bullish consensus strengthening",
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0002,
-    "return_3d": 0.0087,
-    "return_7d": -0.0197,
-    "return_30d": 0.004,
-    "spy_relative_1d": -0.0178,
-    "spy_relative_3d": -0.0057,
-    "spy_relative_7d": -0.0393,
-    "spy_relative_30d": 0.0044,
-    "max_drawdown_7d": -0.0282,
-    "max_drawdown_30d": -0.0575
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -32778,19 +31548,9 @@
     "alerts": [
       "Analyst upside above 20%"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.07,
-    "return_3d": 0.0096,
-    "return_7d": -0.0035,
-    "return_30d": 0.0404,
-    "spy_relative_1d": 0.052,
-    "spy_relative_3d": -0.0048,
-    "spy_relative_7d": -0.0231,
-    "spy_relative_30d": 0.0408,
-    "max_drawdown_7d": -0.0945,
-    "max_drawdown_30d": -0.1204
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -32805,19 +31565,9 @@
     "sector_group": "AI / software",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0274,
-    "return_3d": 0.0114,
-    "return_7d": 0.0806,
-    "return_30d": -0.0106,
-    "spy_relative_1d": 0.0094,
-    "spy_relative_3d": -0.003,
-    "spy_relative_7d": 0.061,
-    "spy_relative_30d": -0.0102,
-    "max_drawdown_7d": -0.0369,
-    "max_drawdown_30d": -0.1364
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -32832,19 +31582,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0022,
-    "return_3d": -0.0419,
-    "return_7d": -0.1134,
-    "return_30d": -0.1425,
-    "spy_relative_1d": -0.0158,
-    "spy_relative_3d": -0.0563,
-    "spy_relative_7d": -0.133,
-    "spy_relative_30d": -0.1421,
-    "max_drawdown_7d": -0.1154,
-    "max_drawdown_30d": -0.1678
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -32861,19 +31601,9 @@
     "alerts": [
       "Market confirmation improving"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0716,
-    "return_3d": -0.005,
-    "return_7d": 0.2562,
-    "return_30d": -0.0564,
-    "spy_relative_1d": 0.0536,
-    "spy_relative_3d": -0.0194,
-    "spy_relative_7d": 0.2366,
-    "spy_relative_30d": -0.056,
-    "max_drawdown_7d": -0.0715,
-    "max_drawdown_30d": -0.2489
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -32888,19 +31618,9 @@
     "sector_group": "AI / software",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0106,
-    "return_3d": 0.025,
-    "return_7d": 0.0098,
-    "return_30d": 0.0213,
-    "spy_relative_1d": -0.0074,
-    "spy_relative_3d": 0.0106,
-    "spy_relative_7d": -0.0098,
-    "spy_relative_30d": 0.0217,
-    "max_drawdown_7d": -0.0269,
-    "max_drawdown_30d": -0.0508
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -32917,19 +31637,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.034,
-    "return_3d": -0.0248,
-    "return_7d": -0.0081,
-    "return_30d": 0.0318,
-    "spy_relative_1d": 0.016,
-    "spy_relative_3d": -0.0392,
-    "spy_relative_7d": -0.0277,
-    "spy_relative_30d": 0.0322,
-    "max_drawdown_7d": -0.0569,
-    "max_drawdown_30d": -0.1878
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -32946,19 +31656,9 @@
     "alerts": [
       "Analyst upside above 20%"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0436,
-    "return_3d": 0.0803,
-    "return_7d": 0.0324,
-    "return_30d": 0.0675,
-    "spy_relative_1d": 0.0256,
-    "spy_relative_3d": 0.0659,
-    "spy_relative_7d": 0.0128,
-    "spy_relative_30d": 0.0679,
-    "max_drawdown_7d": -0.0831,
-    "max_drawdown_30d": -0.0831
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -32976,19 +31676,9 @@
       "Bullish consensus strengthening",
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0097,
-    "return_3d": -0.0133,
-    "return_7d": 0.001,
-    "return_30d": -0.0069,
-    "spy_relative_1d": -0.0083,
-    "spy_relative_3d": -0.0277,
-    "spy_relative_7d": -0.0186,
-    "spy_relative_30d": -0.0065,
-    "max_drawdown_7d": -0.0228,
-    "max_drawdown_30d": -0.0585
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33003,19 +31693,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0232,
-    "return_3d": -0.0414,
-    "return_7d": -0.0589,
-    "return_30d": -0.1253,
-    "spy_relative_1d": -0.0412,
-    "spy_relative_3d": -0.0558,
-    "spy_relative_7d": -0.0785,
-    "spy_relative_30d": -0.1249,
-    "max_drawdown_7d": -0.0589,
-    "max_drawdown_30d": -0.1253
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33030,19 +31710,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0052,
-    "return_3d": -0.0125,
-    "return_7d": -0.0199,
-    "return_30d": -0.0485,
-    "spy_relative_1d": -0.0232,
-    "spy_relative_3d": -0.0269,
-    "spy_relative_7d": -0.0395,
-    "spy_relative_30d": -0.0481,
-    "max_drawdown_7d": -0.0221,
-    "max_drawdown_30d": -0.0523
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33057,19 +31727,9 @@
     "sector_group": "AI / software",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0077,
-    "return_3d": -0.0426,
-    "return_7d": -0.0808,
-    "return_30d": -0.0827,
-    "spy_relative_1d": -0.0103,
-    "spy_relative_3d": -0.057,
-    "spy_relative_7d": -0.1004,
-    "spy_relative_30d": -0.0823,
-    "max_drawdown_7d": -0.0879,
-    "max_drawdown_30d": -0.1246
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33084,19 +31744,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0048,
-    "return_3d": -0.0155,
-    "return_7d": -0.0105,
-    "return_30d": -0.049,
-    "spy_relative_1d": -0.0228,
-    "spy_relative_3d": -0.0299,
-    "spy_relative_7d": -0.0301,
-    "spy_relative_30d": -0.0486,
-    "max_drawdown_7d": -0.0254,
-    "max_drawdown_30d": -0.0605
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33113,19 +31763,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0333,
-    "return_3d": -0.1736,
-    "return_7d": -0.2521,
-    "return_30d": -0.1839,
-    "spy_relative_1d": 0.0153,
-    "spy_relative_3d": -0.188,
-    "spy_relative_7d": -0.2717,
-    "spy_relative_30d": -0.1835,
-    "max_drawdown_7d": -0.2762,
-    "max_drawdown_30d": -0.2886
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33140,19 +31780,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0322,
-    "return_3d": 0.0976,
-    "return_7d": 0.23,
-    "return_30d": 0.1086,
-    "spy_relative_1d": 0.0142,
-    "spy_relative_3d": 0.0832,
-    "spy_relative_7d": 0.2104,
-    "spy_relative_30d": 0.109,
-    "max_drawdown_7d": -0.0048,
-    "max_drawdown_30d": -0.1636
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33167,19 +31797,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0601,
-    "return_3d": 0.1109,
-    "return_7d": 0.1499,
-    "return_30d": 0.0449,
-    "spy_relative_1d": 0.0421,
-    "spy_relative_3d": 0.0965,
-    "spy_relative_7d": 0.1303,
-    "spy_relative_30d": 0.0453,
-    "max_drawdown_7d": -0.0122,
-    "max_drawdown_30d": -0.1246
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33194,19 +31814,9 @@
     "sector_group": "Semiconductors",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0661,
-    "return_3d": 0.0723,
-    "return_7d": 0.0607,
-    "return_30d": -0.135,
-    "spy_relative_1d": 0.0481,
-    "spy_relative_3d": 0.0579,
-    "spy_relative_7d": 0.0411,
-    "spy_relative_30d": -0.1346,
-    "max_drawdown_7d": -0.0274,
-    "max_drawdown_30d": -0.2069
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33223,19 +31833,9 @@
     "alerts": [
       "Market confirmation improving"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0256,
-    "return_3d": 0.0598,
-    "return_7d": 0.0844,
-    "return_30d": 0.0279,
-    "spy_relative_1d": 0.0076,
-    "spy_relative_3d": 0.0454,
-    "spy_relative_7d": 0.0648,
-    "spy_relative_30d": 0.0283,
-    "max_drawdown_7d": -0.0288,
-    "max_drawdown_30d": -0.0832
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33250,19 +31850,9 @@
     "sector_group": null,
     "under_15_flag": true,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0475,
-    "return_3d": 0.0138,
-    "return_7d": 0.0304,
-    "return_30d": 0.4525,
-    "spy_relative_1d": 0.0295,
-    "spy_relative_3d": -0.0006,
-    "spy_relative_7d": 0.0108,
-    "spy_relative_30d": 0.4529,
-    "max_drawdown_7d": -0.1,
-    "max_drawdown_30d": -0.1267
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33277,19 +31867,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0046,
-    "return_3d": -0.0206,
-    "return_7d": -0.0098,
-    "return_30d": -0.0725,
-    "spy_relative_1d": -0.0226,
-    "spy_relative_3d": -0.035,
-    "spy_relative_7d": -0.0294,
-    "spy_relative_30d": -0.0721,
-    "max_drawdown_7d": -0.0269,
-    "max_drawdown_30d": -0.0725
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33306,19 +31886,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0039,
-    "return_3d": -0.0006,
-    "return_7d": -0.0193,
-    "return_30d": 0.1355,
-    "spy_relative_1d": -0.0219,
-    "spy_relative_3d": -0.015,
-    "spy_relative_7d": -0.0389,
-    "spy_relative_30d": 0.1359,
-    "max_drawdown_7d": -0.0338,
-    "max_drawdown_30d": -0.0926
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33333,19 +31903,9 @@
     "sector_group": null,
     "under_15_flag": true,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0212,
-    "return_3d": -0.0186,
-    "return_7d": 0.1501,
-    "return_30d": -0.0009,
-    "spy_relative_1d": 0.0032,
-    "spy_relative_3d": -0.033,
-    "spy_relative_7d": 0.1305,
-    "spy_relative_30d": -0.0005,
-    "max_drawdown_7d": -0.0864,
-    "max_drawdown_30d": -0.1773
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33360,19 +31920,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0037,
-    "return_3d": -0.0164,
-    "return_7d": -0.0834,
-    "return_30d": -0.221,
-    "spy_relative_1d": -0.0143,
-    "spy_relative_3d": -0.0308,
-    "spy_relative_7d": -0.103,
-    "spy_relative_30d": -0.2206,
-    "max_drawdown_7d": -0.0868,
-    "max_drawdown_30d": -0.2239
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33387,19 +31937,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.2261,
-    "return_3d": 0.2197,
-    "return_7d": 0.1843,
-    "return_30d": 0.291,
-    "spy_relative_1d": 0.2081,
-    "spy_relative_3d": 0.2053,
-    "spy_relative_7d": 0.1647,
-    "spy_relative_30d": 0.2914,
-    "max_drawdown_7d": -0.071,
-    "max_drawdown_30d": -0.1632
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33416,19 +31956,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0272,
-    "return_3d": 0.056,
-    "return_7d": 0.171,
-    "return_30d": 0.2927,
-    "spy_relative_1d": 0.0092,
-    "spy_relative_3d": 0.0416,
-    "spy_relative_7d": 0.1514,
-    "spy_relative_30d": 0.2931,
-    "max_drawdown_7d": 0.0,
-    "max_drawdown_30d": -0.0871
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33445,19 +31975,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0082,
-    "return_3d": -0.1094,
-    "return_7d": -0.1378,
-    "return_30d": -0.0742,
-    "spy_relative_1d": -0.0098,
-    "spy_relative_3d": -0.1238,
-    "spy_relative_7d": -0.1574,
-    "spy_relative_30d": -0.0738,
-    "max_drawdown_7d": -0.1448,
-    "max_drawdown_30d": -0.1448
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33472,19 +31992,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.1596,
-    "return_3d": -0.0011,
-    "return_7d": 0.1414,
-    "return_30d": 0.368,
-    "spy_relative_1d": 0.1416,
-    "spy_relative_3d": -0.0155,
-    "spy_relative_7d": 0.1218,
-    "spy_relative_30d": 0.3684,
-    "max_drawdown_7d": -0.2393,
-    "max_drawdown_30d": -0.2401
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33499,19 +32009,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0043,
-    "return_3d": 0.0093,
-    "return_7d": -0.0016,
-    "return_30d": -0.0171,
-    "spy_relative_1d": -0.0137,
-    "spy_relative_3d": -0.0051,
-    "spy_relative_7d": -0.0212,
-    "spy_relative_30d": -0.0167,
-    "max_drawdown_7d": -0.0243,
-    "max_drawdown_30d": -0.0323
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33526,19 +32026,9 @@
     "sector_group": "Space / aerospace",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0059,
-    "return_3d": 0.0305,
-    "return_7d": 0.0282,
-    "return_30d": -0.0946,
-    "spy_relative_1d": -0.0121,
-    "spy_relative_3d": 0.0161,
-    "spy_relative_7d": 0.0086,
-    "spy_relative_30d": -0.0942,
-    "max_drawdown_7d": -0.0061,
-    "max_drawdown_30d": -0.1337
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33553,19 +32043,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0138,
-    "return_3d": -0.0234,
-    "return_7d": -0.054,
-    "return_30d": -0.1243,
-    "spy_relative_1d": -0.0318,
-    "spy_relative_3d": -0.0378,
-    "spy_relative_7d": -0.0736,
-    "spy_relative_30d": -0.1239,
-    "max_drawdown_7d": -0.054,
-    "max_drawdown_30d": -0.1331
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33580,19 +32060,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0149,
-    "return_3d": 0.0227,
-    "return_7d": 0.0522,
-    "return_30d": -0.1024,
-    "spy_relative_1d": -0.0031,
-    "spy_relative_3d": 0.0083,
-    "spy_relative_7d": 0.0326,
-    "spy_relative_30d": -0.102,
-    "max_drawdown_7d": -0.0083,
-    "max_drawdown_30d": -0.1506
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33607,19 +32077,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0553,
-    "return_3d": 0.0356,
-    "return_7d": 0.1149,
-    "return_30d": 0.0805,
-    "spy_relative_1d": 0.0373,
-    "spy_relative_3d": 0.0212,
-    "spy_relative_7d": 0.0953,
-    "spy_relative_30d": 0.0809,
-    "max_drawdown_7d": -0.0187,
-    "max_drawdown_30d": -0.1705
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33634,19 +32094,9 @@
     "sector_group": null,
     "under_15_flag": true,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0835,
-    "return_3d": 0.1031,
-    "return_7d": 0.099,
-    "return_30d": -0.0423,
-    "spy_relative_1d": 0.0655,
-    "spy_relative_3d": 0.0887,
-    "spy_relative_7d": 0.0794,
-    "spy_relative_30d": -0.0419,
-    "max_drawdown_7d": -0.0414,
-    "max_drawdown_30d": -0.2213
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33661,19 +32111,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0155,
-    "return_3d": 0.0173,
-    "return_7d": 0.0495,
-    "return_30d": -0.0603,
-    "spy_relative_1d": -0.0025,
-    "spy_relative_3d": 0.0029,
-    "spy_relative_7d": 0.0299,
-    "spy_relative_30d": -0.0599,
-    "max_drawdown_7d": -0.0127,
-    "max_drawdown_30d": -0.1098
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33688,19 +32128,9 @@
     "sector_group": "Space / aerospace",
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0052,
-    "return_3d": -0.0059,
-    "return_7d": 0.0348,
-    "return_30d": -0.0845,
-    "spy_relative_1d": -0.0128,
-    "spy_relative_3d": -0.0203,
-    "spy_relative_7d": 0.0152,
-    "spy_relative_30d": -0.0841,
-    "max_drawdown_7d": -0.0199,
-    "max_drawdown_30d": -0.1335
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33715,19 +32145,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0548,
-    "return_3d": 0.0179,
-    "return_7d": 0.0578,
-    "return_30d": -0.1864,
-    "spy_relative_1d": 0.0368,
-    "spy_relative_3d": 0.0035,
-    "spy_relative_7d": 0.0382,
-    "spy_relative_30d": -0.186,
-    "max_drawdown_7d": -0.0448,
-    "max_drawdown_30d": -0.2308
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33744,19 +32164,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0117,
-    "return_3d": -0.0064,
-    "return_7d": 0.0329,
-    "return_30d": -0.1231,
-    "spy_relative_1d": -0.0063,
-    "spy_relative_3d": -0.0208,
-    "spy_relative_7d": 0.0133,
-    "spy_relative_30d": -0.1227,
-    "max_drawdown_7d": -0.0277,
-    "max_drawdown_30d": -0.1893
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33771,19 +32181,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0014,
-    "return_3d": -0.0296,
-    "return_7d": -0.0091,
-    "return_30d": -0.0811,
-    "spy_relative_1d": -0.0166,
-    "spy_relative_3d": -0.044,
-    "spy_relative_7d": -0.0287,
-    "spy_relative_30d": -0.0807,
-    "max_drawdown_7d": -0.031,
-    "max_drawdown_30d": -0.1311
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33798,19 +32198,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0262,
-    "return_3d": 0.0461,
-    "return_7d": 0.0962,
-    "return_30d": -0.1079,
-    "spy_relative_1d": 0.0082,
-    "spy_relative_3d": 0.0317,
-    "spy_relative_7d": 0.0766,
-    "spy_relative_30d": -0.1075,
-    "max_drawdown_7d": -0.0282,
-    "max_drawdown_30d": -0.2014
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33825,19 +32215,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0196,
-    "return_3d": 0.0296,
-    "return_7d": -0.003,
-    "return_30d": 0.093,
-    "spy_relative_1d": 0.0016,
-    "spy_relative_3d": 0.0152,
-    "spy_relative_7d": -0.0226,
-    "spy_relative_30d": 0.0934,
-    "max_drawdown_7d": -0.0345,
-    "max_drawdown_30d": -0.0392
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33854,19 +32234,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0815,
-    "return_3d": -0.0934,
-    "return_7d": -0.0594,
-    "return_30d": -0.0924,
-    "spy_relative_1d": -0.0995,
-    "spy_relative_3d": -0.1078,
-    "spy_relative_7d": -0.079,
-    "spy_relative_30d": -0.092,
-    "max_drawdown_7d": -0.0985,
-    "max_drawdown_30d": -0.1301
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33881,19 +32251,9 @@
     "sector_group": null,
     "under_15_flag": true,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0425,
-    "return_3d": -0.0031,
-    "return_7d": -0.0135,
-    "return_30d": 0.0145,
-    "spy_relative_1d": 0.0245,
-    "spy_relative_3d": -0.0175,
-    "spy_relative_7d": -0.0331,
-    "spy_relative_30d": 0.0149,
-    "max_drawdown_7d": -0.0776,
-    "max_drawdown_30d": -0.0776
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33910,19 +32270,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0887,
-    "return_3d": 0.0774,
-    "return_7d": 0.0667,
-    "return_30d": -0.1881,
-    "spy_relative_1d": 0.0707,
-    "spy_relative_3d": 0.063,
-    "spy_relative_7d": 0.0471,
-    "spy_relative_30d": -0.1877,
-    "max_drawdown_7d": -0.0699,
-    "max_drawdown_30d": -0.2921
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33939,19 +32289,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0857,
-    "return_3d": 0.0394,
-    "return_7d": 0.0546,
-    "return_30d": -0.1359,
-    "spy_relative_1d": 0.0677,
-    "spy_relative_3d": 0.025,
-    "spy_relative_7d": 0.035,
-    "spy_relative_30d": -0.1355,
-    "max_drawdown_7d": -0.0457,
-    "max_drawdown_30d": -0.2779
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33968,19 +32308,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0044,
-    "return_3d": 0.0299,
-    "return_7d": 0.0708,
-    "return_30d": 0.0441,
-    "spy_relative_1d": -0.0224,
-    "spy_relative_3d": 0.0155,
-    "spy_relative_7d": 0.0512,
-    "spy_relative_30d": 0.0445,
-    "max_drawdown_7d": -0.0044,
-    "max_drawdown_30d": -0.0632
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -33997,19 +32327,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0262,
-    "return_3d": -0.1244,
-    "return_7d": -0.1561,
-    "return_30d": -0.0835,
-    "spy_relative_1d": -0.0442,
-    "spy_relative_3d": -0.1388,
-    "spy_relative_7d": -0.1757,
-    "spy_relative_30d": -0.0831,
-    "max_drawdown_7d": -0.1613,
-    "max_drawdown_30d": -0.1613
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -34026,19 +32346,9 @@
     "alerts": [
       "New strong catalyst signal"
     ],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": -0.0171,
-    "return_3d": -0.0135,
-    "return_7d": -0.0031,
-    "return_30d": 0.0336,
-    "spy_relative_1d": -0.0351,
-    "spy_relative_3d": -0.0279,
-    "spy_relative_7d": -0.0227,
-    "spy_relative_30d": 0.034,
-    "max_drawdown_7d": -0.0171,
-    "max_drawdown_30d": -0.0533
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -34053,19 +32363,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.0,
-    "return_3d": -0.0123,
-    "return_7d": -0.0215,
-    "return_30d": -0.0799,
-    "spy_relative_1d": -0.018,
-    "spy_relative_3d": -0.0267,
-    "spy_relative_7d": -0.0411,
-    "spy_relative_30d": -0.0795,
-    "max_drawdown_7d": -0.0349,
-    "max_drawdown_30d": -0.0799
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-03",
@@ -34097,19 +32397,9 @@
     "sector_group": null,
     "under_15_flag": false,
     "alerts": [],
-    "pending": false,
-    "pending_reason": null,
-    "error": null,
-    "return_1d": 0.018,
-    "return_3d": 0.0144,
-    "return_7d": 0.0196,
-    "return_30d": -0.0004,
-    "spy_relative_1d": 0.0,
-    "spy_relative_3d": 0.0,
-    "spy_relative_7d": 0.0,
-    "spy_relative_30d": 0.0,
-    "max_drawdown_7d": -0.0036,
-    "max_drawdown_30d": -0.0263
+    "pending": true,
+    "pending_reason": "Price history unavailable",
+    "error": null
   },
   {
     "scan_date": "2026-08-24",
