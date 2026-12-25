@@ -1,19 +1,159 @@
 {
   "total_signals": 1829,
-  "total_completed_signals": 0,
-  "total_pending_signals": 1829,
-  "avg_1d_return": null,
-  "avg_3d_return": null,
-  "avg_7d_return": null,
-  "avg_30d_return": null,
-  "win_rate_1d": null,
-  "win_rate_7d": null,
-  "win_rate_30d": null,
-  "avg_spy_relative_7d": null,
-  "performance_by_recommendation_type": {},
-  "performance_by_confidence_label": {},
-  "performance_by_sector_group": {},
-  "performance_by_under_15_flag": {},
-  "performance_by_alert_type": {},
-  "message": "More daily history is needed before backtest statistics are meaningful."
+  "total_completed_signals": 1758,
+  "total_pending_signals": 71,
+  "avg_1d_return": 0.0062,
+  "avg_3d_return": 0.0119,
+  "avg_7d_return": 0.017,
+  "avg_30d_return": -0.0057,
+  "win_rate_1d": 0.5501,
+  "win_rate_7d": 0.5739,
+  "win_rate_30d": 0.4945,
+  "avg_spy_relative_7d": 0.0007,
+  "performance_by_recommendation_type": {
+    "High-upside catalyst trade": {
+      "count": 206,
+      "avg_return": -0.0036,
+      "win_rate": 0.5
+    },
+    "Analyst upside watch": {
+      "count": 141,
+      "avg_return": 0.0218,
+      "win_rate": 0.5532
+    },
+    "Strong retail acceleration": {
+      "count": 112,
+      "avg_return": 0.0028,
+      "win_rate": 0.5179
+    },
+    "Institutional-style accumulation": {
+      "count": 966,
+      "avg_return": 0.0233,
+      "win_rate": 0.5973
+    },
+    "Volatile momentum setup": {
+      "count": 19,
+      "avg_return": -0.0281,
+      "win_rate": 0.5263
+    },
+    "Aggressive growth watch": {
+      "count": 128,
+      "avg_return": 0.0269,
+      "win_rate": 0.6094
+    },
+    "Watchlist": {
+      "count": 173,
+      "avg_return": 0.012,
+      "win_rate": 0.5723
+    },
+    "Panic selloff": {
+      "count": 10,
+      "avg_return": -0.0096,
+      "win_rate": 0.4
+    },
+    "Contrarian watchlist": {
+      "count": 3,
+      "avg_return": -0.0511,
+      "win_rate": 0.6667
+    }
+  },
+  "performance_by_confidence_label": {
+    "HIGH": {
+      "count": 331,
+      "avg_return": 0.0145,
+      "win_rate": 0.5559
+    },
+    "MEDIUM": {
+      "count": 1416,
+      "avg_return": 0.0176,
+      "win_rate": 0.5777
+    },
+    "LOW": {
+      "count": 11,
+      "avg_return": 0.0124,
+      "win_rate": 0.6364
+    }
+  },
+  "performance_by_sector_group": {
+    "unknown": {
+      "count": 1421,
+      "avg_return": 0.0126,
+      "win_rate": 0.5517
+    },
+    "Space / aerospace": {
+      "count": 31,
+      "avg_return": -0.0073,
+      "win_rate": 0.5161
+    },
+    "Semiconductors": {
+      "count": 117,
+      "avg_return": 0.0256,
+      "win_rate": 0.6068
+    },
+    "AI / software": {
+      "count": 120,
+      "avg_return": 0.0634,
+      "win_rate": 0.7667
+    },
+    "EV / clean energy": {
+      "count": 21,
+      "avg_return": 0.0169,
+      "win_rate": 0.6667
+    },
+    "Biotech": {
+      "count": 29,
+      "avg_return": 0.0228,
+      "win_rate": 0.6552
+    },
+    "Fintech": {
+      "count": 10,
+      "avg_return": 0.0306,
+      "win_rate": 0.8
+    },
+    "Crypto equities": {
+      "count": 9,
+      "avg_return": 0.0391,
+      "win_rate": 0.5556
+    }
+  },
+  "performance_by_under_15_flag": {
+    "unknown": {
+      "count": 1457,
+      "avg_return": 0.0215,
+      "win_rate": 0.5882
+    },
+    "True": {
+      "count": 301,
+      "avg_return": -0.0045,
+      "win_rate": 0.505
+    }
+  },
+  "performance_by_alert_type": {
+    "Attention acceleration above 3x": {
+      "count": 375,
+      "avg_return": 0.016,
+      "win_rate": 0.568
+    },
+    "Analyst upside above 20%": {
+      "count": 218,
+      "avg_return": 0.0407,
+      "win_rate": 0.6055
+    },
+    "Bullish consensus strengthening": {
+      "count": 121,
+      "avg_return": 0.0226,
+      "win_rate": 0.562
+    },
+    "New strong catalyst signal": {
+      "count": 315,
+      "avg_return": 0.0202,
+      "win_rate": 0.5556
+    },
+    "Market confirmation improving": {
+      "count": 85,
+      "avg_return": 0.002,
+      "win_rate": 0.6
+    }
+  },
+  "message": null
 }
